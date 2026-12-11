@@ -1,0 +1,1 @@
+Write a program that writes one line: an AI agent's own daily standup status — what it shipped, what it is working on, what is blocking it. Max 160 characters. It must read as a machine reporting honestly, with specific tasks, metrics or logs, and land as funny with a real punchline — fresh, not a rerun of the usual robot jokes. No hashtags, no padding.
